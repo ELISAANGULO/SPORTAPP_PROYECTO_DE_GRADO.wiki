@@ -1,6 +1,6 @@
-SPORTAPP
+## SPORTAPP
 
-## EQUIPO_13
+# EQUIPO_13
 
 | Nombre            | email | Roles|
 | -------------     | ------------- |------------|
