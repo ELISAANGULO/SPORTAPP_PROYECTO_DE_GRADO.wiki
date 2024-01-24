@@ -3,11 +3,8 @@
 * [Contrato](Contrato)
 * [Workflow](Workflow)
 -------------------------------------
-#### INCEPTION
+#### SEMANA 1
 
-* [Sesiones síncronas](sesiones-sincronicas-1)
-* [Product backlog](Listado-de-Historias-de-usuario)
-* [Diseño de UI](diseno-ui)
-* [Diseño de UI Interactivo](diseno-ui-interactivo)
-* [Estimacion PHUS](estimacion)
-* [Retrospectiva Inception](retrospectiva-1)
+* [Epicas_features](enlace)
+* [Acta de constitución](enlace)
+* [video en Voicethread](enlace)
