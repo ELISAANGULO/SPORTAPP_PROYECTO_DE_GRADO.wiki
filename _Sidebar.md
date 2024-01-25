@@ -5,6 +5,6 @@
 -------------------------------------
 #### SEMANA 1
 
-* [Epicas_features](enlace)
-* [Acta de constitución](enlace)
-* [video en Voicethread](enlace)
+* [Epicas_features](JIRA)
+* [Acta de constitución](ACTA)
+* [video en Voicethread](PRESENTACION)
