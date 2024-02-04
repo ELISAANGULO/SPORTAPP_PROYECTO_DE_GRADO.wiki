@@ -13,6 +13,7 @@
 
 * [DOCUMENTO COMPLETO ENTREGA 2](Entrega2)
 * [DOCUMENTO DEL ALCANCE EDT](EDT)
+* [Objetivos, restricciones,  requisitos de calidad  e historias de arquitectura](HOJA_TRABAJO)
 * [HISTORIAS DE ARQUITECTURA JIRA](HU)
 * [BACKLOG DE ARQUITECTURA](BACKLOG)
 * [TABLERO DEL PROYECTO](BOARD)
