@@ -13,4 +13,4 @@
 
 # MODELO DE DESPLIEGUE
 
-![ProyectoFinal1-Despliegue drawio(1)](https://github.com/ELISAANGULO/SPORTAPP_PROYECTO_DE_GRADO/assets/65684643/8db4d052-1d75-4c83-9447-e545d7dd7204)
+![ProyectoFinal1-Despliegue drawio(2)](https://github.com/ELISAANGULO/SPORTAPP_PROYECTO_DE_GRADO/assets/65684643/48aca50d-e72f-4051-822b-82c517725ce6)
