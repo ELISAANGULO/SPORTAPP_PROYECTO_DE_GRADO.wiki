@@ -1,0 +1,1 @@
+En esta sección se encuentra el tablero del proyecto. [Tablero de SportAPP](https://uniandes-eangulov.atlassian.net/jira/software/projects/KAN/boards/1)
