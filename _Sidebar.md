@@ -12,4 +12,4 @@
 #### SEMANA 2
 
 * [Estrategia de pruebas](Estrategia)
-* [video en Voicethread](PRESENTACIONSEMANA 2)
+* [video en Voicethread](PRESENTACION_SEMANA2)
