@@ -1,0 +1,1 @@
+En esta sección se encuentran las HU de arquitectura definidad: [Enlace](https://uniandes-eangulov.atlassian.net/jira/software/projects/KAN/boards/1/backlog)
