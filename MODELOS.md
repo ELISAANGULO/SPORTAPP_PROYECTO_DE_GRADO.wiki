@@ -4,12 +4,13 @@
 
 # MODELO DE DOMINIO
 
-![image](https://github.com/ELISAANGULO/SPORTAPP_PROYECTO_DE_GRADO/assets/65684643/e6556148-6bf2-42f2-9424-f3ba8c6db45d)
+![ProyectoFinal1-Dominio drawio](https://github.com/ELISAANGULO/SPORTAPP_PROYECTO_DE_GRADO/assets/65684643/12913018-e9f4-4823-a494-67f1e0349a04)
 
 
 # MODELO DE COMPONENTES
 
-![image](https://github.com/ELISAANGULO/SPORTAPP_PROYECTO_DE_GRADO/assets/65684643/3ce0e340-69c6-40a1-878b-7b0bddd9c297)
+![ProyectoFinal1-Componentes drawio(1)](https://github.com/ELISAANGULO/SPORTAPP_PROYECTO_DE_GRADO/assets/65684643/f02469ee-1358-49be-ac19-57121739576f)
 
 # MODELO DE DESPLIEGUE
-![image](https://github.com/ELISAANGULO/SPORTAPP_PROYECTO_DE_GRADO/assets/65684643/11b268fc-ee27-4cbb-9536-1d3f40e36141)
+
+![ProyectoFinal1-Despliegue drawio(1)](https://github.com/ELISAANGULO/SPORTAPP_PROYECTO_DE_GRADO/assets/65684643/8db4d052-1d75-4c83-9447-e545d7dd7204)
