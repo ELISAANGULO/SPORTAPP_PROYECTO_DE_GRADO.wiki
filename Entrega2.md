@@ -1,2 +1,3 @@
 En el presente documento se encuentran detallados cada uno de los puntos correspondientes a la entrega de la semana 2 
-[ENTREGA SEMANA 2 SPORTAPP.pdf](https://github.com/ELISAANGULO/SPORTAPP_PROYECTO_DE_GRADO/files/14154735/ENTREGA.SEMANA.2.SPORTAPP.pdf)
+
+[ENTREGA SEMANA 2 SPORTAPP.pdf](https://github.com/ELISAANGULO/SPORTAPP_PROYECTO_DE_GRADO/files/14155139/ENTREGA.SEMANA.2.SPORTAPP.pdf)
