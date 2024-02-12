@@ -1,0 +1,1 @@
+En esta sección se encontrara el acceso al backlog del proyecto. [Acceso backlog](https://uniandes-eangulov.atlassian.net/jira/software/projects/KAN/boards/1/backlog)
