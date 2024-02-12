@@ -1,1 +1,1 @@
-En este enlace se encuentra la grabacion correspondiente a la entrega de la semana 2 [Enlace](https://uniandes.voicethread.com/share/26787261/)
+En este enlace se encuentra la grabacion correspondiente a la entrega de la semana 3 [Enlace](https://uniandes.voicethread.com/share/26787261/)
