@@ -1,0 +1,1 @@
+En este enlace se encuentra el tablero del proyecto con las difentes actividades realizadas en el transcurso de la semana [enlace](https://github.com/users/ELISAANGULO/projects/5)
