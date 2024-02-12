@@ -1,16 +1,16 @@
 # MODELO DE CONTEXTO 
 
-![image](https://github.com/ELISAANGULO/SPORTAPP_PROYECTO_DE_GRADO/assets/65684643/cc5f109e-05d2-44a0-9a43-593c25882970)
+![ProyectoFinal1-Contexto drawio](https://github.com/ELISAANGULO/SPORTAPP_PROYECTO_DE_GRADO/assets/65684643/5927a893-2375-4356-8656-2d2255e46406)
 
 # MODELO DE DOMINIO
 
-![ProyectoFinal1-Dominio drawio](https://github.com/ELISAANGULO/SPORTAPP_PROYECTO_DE_GRADO/assets/65684643/12913018-e9f4-4823-a494-67f1e0349a04)
+![ProyectoFinal1-Dominio drawio](https://github.com/ELISAANGULO/SPORTAPP_PROYECTO_DE_GRADO/assets/65684643/20ea9546-32ac-4ef6-8390-b1c8c082e703)
 
 
 # MODELO DE COMPONENTES
 
-![ProyectoFinal1-Componentes drawio(1)](https://github.com/ELISAANGULO/SPORTAPP_PROYECTO_DE_GRADO/assets/65684643/f02469ee-1358-49be-ac19-57121739576f)
+![ProyectoFinal1-Componentes drawio](https://github.com/ELISAANGULO/SPORTAPP_PROYECTO_DE_GRADO/assets/65684643/2655aff2-ce37-43e0-bd85-dc22cef24268)
 
 # MODELO DE DESPLIEGUE
 
-![ProyectoFinal1-Despliegue drawio(2)](https://github.com/ELISAANGULO/SPORTAPP_PROYECTO_DE_GRADO/assets/65684643/48aca50d-e72f-4051-822b-82c517725ce6)
+![ProyectoFinal1-Despliegue drawio](https://github.com/ELISAANGULO/SPORTAPP_PROYECTO_DE_GRADO/assets/65684643/e50df344-c7b8-4615-a554-692e1154316e)
