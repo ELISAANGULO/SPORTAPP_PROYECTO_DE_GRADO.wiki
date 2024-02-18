@@ -29,3 +29,8 @@
 * [TABLERO DEL PROYECTO SEM3](BOARDSEM3)
 * [BACKLOG DE ARQUITECTURA SEM3](BACKLOGSEM3)
 * [video en Voicethread](PRESENTACION_SEMANA3)
+
+-------------------------------------
+#### SEMANA 4
+* [DOCUMENTO COMPLETO ENTREGA 4](Entrega4)
+* [video en Voicethread](PRESENTACION_SEMANA4)
