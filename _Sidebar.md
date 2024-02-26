@@ -35,3 +35,10 @@
 * [DOCUMENTO COMPLETO ENTREGA 4](Entrega4)
 * [EXPERIMENTO](Experimento)
 * [video en Voicethread](PRESENTACION_SEMANA4)
+
+-------------------------------------
+#### SEMANA 5
+* [DOCUMENTO COMPLETO ENTREGA 5](Entrega5)
+* [EXPERIMENTO](Experimento_SEM5)
+* [ESTRATEGIA DE PRUEBAS](ESTRATEGIA_PRUEBAS_SEM5)
+* [video en Voicethread](PRESENTACION_SEMANA5)
