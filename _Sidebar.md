@@ -45,7 +45,7 @@
 
 -------------------------------------
 #### SEMANA 6
-* [Experimento de arquitectura](Entrega6)
+* [Informe Experimento de arquitectura](Entrega6)
 * [Prototipo Web](Prototipo_Web‐SportAPP)
 * [ESTRATEGIA DE PRUEBAS](ESTRATEGIA_PRUEBAS_SEM5)
 * [video en Voicethread](PRESENTACION_SEMANA6)
