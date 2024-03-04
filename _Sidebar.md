@@ -42,3 +42,10 @@
 * [EXPERIMENTO](Experimento_SEM5)
 * [ESTRATEGIA DE PRUEBAS](ESTRATEGIA_PRUEBAS_SEM5)
 * [video en Voicethread](PRESENTACION_SEMANA5)
+
+-------------------------------------
+#### SEMANA 6
+* [Experimento de arquitectura](Entrega6)
+* [Prototipo Web](Prototipo_Web)
+* [ESTRATEGIA DE PRUEBAS](ESTRATEGIA_PRUEBAS_SEM5)
+* [video en Voicethread](PRESENTACION_SEMANA6)
