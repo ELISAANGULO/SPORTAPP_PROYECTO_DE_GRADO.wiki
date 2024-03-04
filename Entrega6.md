@@ -2,7 +2,8 @@
 
 
 ## Experimento sin optimizacion
-https://uniandes-miso.slack.com/files/U03SBKXCYBG/F06M8UFBW31/reporte_de_prueba_de_rendimiento.pdf?origin_team=T016SMWPSQ5&origin_channel=C04LYH9QU57
+[Reporte de prueba de rendimiento.pdf](https://github.com/ELISAANGULO/SPORTAPP_PROYECTO_DE_GRADO/files/14476399/Reporte.de.prueba.de.rendimiento.pdf)
+
 
 ## Experimento con optimizacion
 
