@@ -1,0 +1,1 @@
+En este enlace se encuentra la grabacion correspondiente a la entrega de la semana 6 [Enlace](https://uniandes.voicethread.com/myvoice/thread/27275192/)
