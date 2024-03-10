@@ -1,0 +1,1 @@
+(https://www.figma.com/proto/P7i5xxZ05XBfjcSuyx7fY7/Sport-App?type=design&node-id=32-578&t=K40c0yAbOayZVM8S-0&scaling=scale-down&page-id=0%3A1&starting-point-node-id=32%3A578)
