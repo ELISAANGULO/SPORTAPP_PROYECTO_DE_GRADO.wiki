@@ -1,0 +1,1 @@
+En el Jira se encuentra el detalle de las HU que componen el SPRINT 1
