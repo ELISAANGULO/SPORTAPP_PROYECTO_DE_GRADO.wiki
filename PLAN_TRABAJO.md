@@ -1,4 +1,4 @@
-
+En este enlace se el acceso a Jira con la descripcion del plan de trabajo [Enlace](https://uniandes-eangulov.atlassian.net/jira/software/projects/KAN/boards/1/backlog)
 
 ## SPRINT 1
 
