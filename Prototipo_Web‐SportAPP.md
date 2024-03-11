@@ -1,5 +1,5 @@
 # APLICATIVO SPORTAPP
-En este enlace se encuentra el prototipo realizado para SportApp en su version Movil [Enlace](https://www.figma.com/proto/P7i5xxZ05XBfjcSuyx7fY7/Sport-App-Mobile?type=design&node-id=32-578&t=edKdNgF1xcmPNaAk-0&scaling=scale-down&page-id=0%3A1&starting-point-node-id=32%3A578)
+En este enlace se encuentra el prototipo realizado para SportApp en su version Web [Enlace](https://www.figma.com/proto/0Oko7kCayTCvxxEQKnJVeI/SportApp-Web?type=design&node-id=2-11&t=ExT3WAoOVxcqRwct-0&scaling=scale-down-width&page-id=0%3A1&starting-point-node-id=2%3A11)
 
 ## HOME
 ![Sport-App-Home](https://github.com/ELISAANGULO/SPORTAPP_PROYECTO_DE_GRADO/assets/65684643/d3f94b7d-8256-4836-806e-714da13a3dda)
