@@ -60,3 +60,15 @@
 * [DETALLE SPRINT 1](SPRINT1)
 * [TABLERO DEL PROYECTO](BOARDSEM3)
 * [video en Voicethread](PRESENTACION_SEMANA7)
+
+-------------------------------------
+#### SEMANA 8
+* [Informe Experimento de arquitectura](Entrega6)
+* [Prototipo Movil](Prototipo_Movil‐SportAPP)
+* [Prototipo Web](Prototipo_Web‐SportAPP)
+* [ESTRATEGIA DE PRUEBAS](ESTRATEGIA_PRUEBAS_SEM5)
+* [PLAN DE TRABAJO SPRINTS](PLAN_TRABAJO)
+* [LECCIONES APRENDIDAS](LECCIONES_APRENDIDAS)
+* [DETALLE SPRINT 1](SPRINT1)
+* [TABLERO DEL PROYECTO](BOARDSEM3)
+* [video en Voicethread](PRESENTACION_SEMANA8)
