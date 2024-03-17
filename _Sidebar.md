@@ -63,6 +63,7 @@
 
 -------------------------------------
 #### SEMANA 8
+* [DOCUMENTACION TECNICA](DOCUMENTACION-TECNICA)
 * [Informe Experimento de arquitectura](Entrega6)
 * [Prototipo Movil](Prototipo_Movil‐SportAPP)
 * [Prototipo Web](Prototipo_Web‐SportAPP)
