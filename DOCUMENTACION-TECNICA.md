@@ -1,0 +1,1 @@
+En este apartado se encuentra un documento con todo el detalle tecnico de SPORTAPP, para la construcción de el aplicativo en la version Web y Movil [DOCUMENTACION TECNICA  SPORTAPP.pdf](https://github.com/ELISAANGULO/SPORTAPP_PROYECTO_DE_GRADO/files/14625706/DOCUMENTACION.TECNICA.SPORTAPP.pdf)
