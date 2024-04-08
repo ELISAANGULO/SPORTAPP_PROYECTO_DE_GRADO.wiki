@@ -74,3 +74,15 @@
 * [DETALLE SPRINT 1](SPRINT1)
 * [TABLERO DEL PROYECTO](BOARDSEM3)
 * [video en Voicethread](PRESENTACION_SEMANA8)
+
+-------------------------------------
+## PROYECTO DE GRADO
+#### SEMANA 1
+* [Parametrizacion de integracion continua](DESPLIEGUE-CONTINUO)
+* [SPRINT BACKLOG](SPRINT1)
+* [Commits/pullrequest](Comits)
+* [Workflow](Workflow)
+* [PRUEBAS](EJECUCION-PRUEBAS)
+* [EVIDENCIAS GRAFICAS](EVIDENCIAS)
+* [TABLERO DEL PROYECTO](BOARDSEM3)
+* [video en Voicethread](PROYECTO2_SEMANA1)
