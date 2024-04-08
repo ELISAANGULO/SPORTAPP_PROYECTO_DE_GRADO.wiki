@@ -78,11 +78,8 @@
 -------------------------------------
 ## PROYECTO DE GRADO 2
 #### SEMANA 1
-* [Parametrizacion de integracion continua](DESPLIEGUE-CONTINUO)
-* [SPRINT BACKLOG](SPRINT1)
-* [Commits/pullrequest](Comits)
+* [Configuracion de ambiente](DESPLIEGUE-CONTINUO)
+* [Evidencias de avance semanal](SPRINT1)
 * [Workflow](Workflow)
-* [PRUEBAS](EJECUCION-PRUEBAS)
-* [EVIDENCIAS GRAFICAS](EVIDENCIAS)
 * [TABLERO DEL PROYECTO](BOARDSEM3)
 * [video en Voicethread](PROYECTO2_SEMANA1)
