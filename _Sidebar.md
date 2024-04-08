@@ -76,7 +76,7 @@
 * [video en Voicethread](PRESENTACION_SEMANA8)
 
 -------------------------------------
-## PROYECTO DE GRADO
+## PROYECTO DE GRADO 2
 #### SEMANA 1
 * [Parametrizacion de integracion continua](DESPLIEGUE-CONTINUO)
 * [SPRINT BACKLOG](SPRINT1)
