@@ -79,7 +79,7 @@
 ## PROYECTO DE GRADO 2
 #### SEMANA 1
 * [Configuracion de ambiente](DESPLIEGUE-CONTINUO)
-* [Evidencias de avance semanal](EVIDENCIAS-PROYECTO 2)
+* [Evidencias de avance semanal](EVIDENCIAS-PROYECTO2)
 * [Workflow](Workflow)
 * [TABLERO DEL PROYECTO](BOARDSEM3)
 * [video en Voicethread](PROYECTO2_SEMANA1)
