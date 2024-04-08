@@ -1,0 +1,1 @@
+En este enlace se encuetra el acceso al video de evidencias correspondiente a la semana 1 [ENTREGA](https://uniandes.voicethread.com/myvoice/thread/27898521)
