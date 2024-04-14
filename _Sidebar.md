@@ -83,3 +83,12 @@
 * [Workflow](Workflow)
 * [TABLERO DEL PROYECTO](BOARDSEM3)
 * [video en Voicethread](PROYECTO2_SEMANA1)
+
+-------------------------------------
+#### SEMANA 2
+
+* [Configuracion de ambiente](DESPLIEGUE-CONTINUO)
+* [Evidencias de avance semanal](EVIDENCIAS-PROYECTO2)
+* [Workflow](Workflow)
+* [TABLERO DEL PROYECTO](BOARDSEM3)
+* [video en Voicethread](PROYECTO2_SEMANA1)
