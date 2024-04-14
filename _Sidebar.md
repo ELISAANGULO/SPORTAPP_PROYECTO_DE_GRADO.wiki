@@ -90,5 +90,6 @@
 * [Configuracion de ambiente](DESPLIEGUE-CONTINUO)
 * [Evidencias de avance semanal](EVIDENCIAS-PROYECTO2)
 * [Workflow](Workflow)
+* [Retrospectiva Sprint 1](Retrospectiva-sprint1)
 * [TABLERO DEL PROYECTO](BOARDSEM3)
 * [video en Voicethread](PROYECTO2_SEMANA1)
