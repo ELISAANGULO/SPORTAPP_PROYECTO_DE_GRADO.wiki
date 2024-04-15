@@ -87,7 +87,7 @@
 -------------------------------------
 #### SEMANA 2
 
-* [Eidencias de avance devops](DESPLIEGUE-CONTINUO-DEVOPS)
+* [Evidencias de avance devops](DESPLIEGUE-CONTINUO-DEVOPS)
 * [Evidencias Cierre de Sprint 1](EVIDENCIAS-PROYECTO2-SEMANA2)
 * [Workflow](Workflow)
 * [DETALLE SPRINT 2](Historias-Detalle-sprint2)
