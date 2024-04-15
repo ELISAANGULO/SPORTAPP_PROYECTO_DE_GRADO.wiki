@@ -87,8 +87,8 @@
 -------------------------------------
 #### SEMANA 2
 
-* [Configuracion de ambiente](DESPLIEGUE-CONTINUO)
-* [Evidencias de avance semanal](EVIDENCIAS-PROYECTO2)
+* [Eidencias de avance devops](DESPLIEGUE-CONTINUO-DEVOPS)
+* [Evidencias Cierre de Sprint 1](EVIDENCIAS-PROYECTO2-SEMANA2)
 * [Workflow](Workflow)
 * [DETALLE SPRINT 2](Historias-Detalle-sprint2)
 * [Retrospectiva Sprint 1](Retrospectiva-sprint1)
