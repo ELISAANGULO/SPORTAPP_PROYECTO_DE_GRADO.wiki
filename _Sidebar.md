@@ -105,3 +105,13 @@
 * [TABLERO DEL PROYECTO](BOARDSEM3)
 * [video en Voicethread Semana 3](PROYECTO2_SEMANA3)
 
+-------------------------------------
+#### SEMANA 4
+
+* [Evidencias de avance devops](DESPLIEGUE-CONTINUO-DEVOPS-SEMANA4)
+* [Evidencias Cierre Sprin 2](EVIDENCIAS-PROYECTO2-SEMANA4)
+* [Workflow](Workflow)
+* [DETALLE SPRINT 3](Historias-Detalle-sprint3)
+* [Retrospectiva Sprint 2](Retrospectiva-sprint2)
+* [TABLERO DEL PROYECTO](BOARDSEM3)
+* [video en Voicethread Semana 4](PROYECTO2_SEMANA4)
