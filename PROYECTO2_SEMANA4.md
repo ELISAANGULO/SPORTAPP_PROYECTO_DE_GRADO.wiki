@@ -1,1 +1,1 @@
-En este enlace se encuetra el acceso al video de evidencias correspondiente a la semana 4 [ENTREGA](https://uniandes.voicethread.com/share/28080525)
+En este enlace se encuetra el acceso al video de evidencias correspondiente a la semana 4 [ENTREGA](https://uniandes.voicethread.com/myvoice/thread/28128232)
