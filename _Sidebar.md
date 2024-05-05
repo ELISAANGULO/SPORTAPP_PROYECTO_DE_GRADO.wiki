@@ -115,3 +115,13 @@
 * [Retrospectiva Sprint 2](Retrospectiva-sprint2)
 * [TABLERO DEL PROYECTO](BOARDSEM3)
 * [video en Voicethread Semana 4](PROYECTO2_SEMANA4)
+
+-------------------------------------
+#### SEMANA 5
+
+* [Evidencias de avance devops](DESPLIEGUE-CONTINUO-DEVOPS-SEMANA5)
+* [Evidencias Avance Semanal](EVIDENCIAS-PROYECTO2-SEMANA5)
+* [Workflow](Workflow)
+* [DETALLE SPRINT 3](Historias-Detalle-sprint3)
+* [TABLERO DEL PROYECTO](BOARDSEM3)
+* [video en Voicethread Semana 5](PROYECTO2_SEMANA5)
