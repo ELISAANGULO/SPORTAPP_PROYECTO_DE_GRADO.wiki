@@ -125,3 +125,13 @@
 * [DETALLE SPRINT 3](Historias-Detalle-sprint3)
 * [TABLERO DEL PROYECTO](BOARDSEM3)
 * [video en Voicethread Semana 5](PROYECTO2_SEMANA5)
+
+-------------------------------------
+#### SEMANA 6
+
+* [Evidencias de avance devops](DESPLIEGUE-CONTINUO-DEVOPS-SEMANA6)
+* [Evidencias Avance Semanal](EVIDENCIAS-PROYECTO2-SEMANA6)
+* [Workflow](Workflow)
+* [DETALLE SPRINT 3](Historias-Detalle-sprint3)
+* [TABLERO DEL PROYECTO](BOARDSEM3)
+* [video en Voicethread Semana 6](PROYECTO2_SEMANA6)
