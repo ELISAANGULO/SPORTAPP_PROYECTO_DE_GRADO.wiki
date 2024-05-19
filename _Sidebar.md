@@ -140,7 +140,7 @@
 #### SEMANA 7
 
 * [Evidencias de avance devops](DESPLIEGUE-CONTINUO-DEVOPS-SEMANA7)
-* [Evidencias Cierre Sprint 3](EVIDENCIAS-PROYECTO2-SEMANA67)
+* [Evidencias Cierre Sprint 3](EVIDENCIAS-CIERRE-SPRINT)
 * [Guia Usuario SportApp](Guia-usuarios-SportAPP)
 * [Workflow](Workflow)
 * [DETALLE SPRINT 3](Historias-Detalle-sprint3)
