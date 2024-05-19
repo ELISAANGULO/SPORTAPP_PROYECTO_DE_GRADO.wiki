@@ -142,6 +142,7 @@
 * [Evidencias de avance devops](DESPLIEGUE-CONTINUO-DEVOPS-SEMANA7)
 * [Evidencias Cierre Sprint 3](EVIDENCIAS-CIERRE-SPRINT)
 * [Guia Usuario SportApp](Guia-usuarios-SportAPP)
+* [DOCUMENTACION TECNICA](DOCUMENTACION-TECNICA)
 * [Workflow](Workflow)
 * [DETALLE SPRINT 3](Historias-Detalle-sprint3)
 * [Retrospectiva Sprint 3](Retrospectiva-sprint3)
