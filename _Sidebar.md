@@ -148,3 +148,8 @@
 * [Retrospectiva Sprint 3](Retrospectiva-sprint3)
 * [TABLERO DEL PROYECTO](BOARDSEM3)
 * [video en Voicethread Semana 7](PROYECTO2_SEMANA7)
+
+-------------------------------------
+#### SEMANA 8
+
+* [Video presentación final](ENTREGA-SEMANA8)
